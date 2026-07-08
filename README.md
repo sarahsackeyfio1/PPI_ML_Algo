@@ -3,7 +3,8 @@ This project uses machine learning techniques to predict novel protein-protein i
 
 Proteins play a critical role in the processes that support life. Many of these processes happen via protein-protein interactions (PPIs). PPI prediction is central to the discovery of new drug targets and machine learning techniques are well suited to help us make these predictions based on biological data. This project uses feature engineering in conjuction with linear regression and a neural net model to predict PPIs. 
 
-Data is from BIOGRID 
+Positive protein interactions from BioGRID 
+Negative protein interactions generated from UniProt
 
 This model outputs the accuracy of the model on the test set. 
 
