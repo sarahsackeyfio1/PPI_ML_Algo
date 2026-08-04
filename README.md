@@ -9,4 +9,4 @@ Negative protein interactions generated from UniProt
 This model outputs the accuracy of the model on the test set. 
 
 How to run it
-Adding a line from terminal on my laptop to README as a test
+
